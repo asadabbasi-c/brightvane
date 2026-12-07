@@ -1,0 +1,14 @@
+# Brightvane
+
+> Brightvane is an independent product studio (Brightvane LLC, New Mexico, USA; studios in Karachi and Islamabad, Pakistan) that builds, owns and grows SaaS, consumer apps and applied-AI products. Founder: Asad Abbasi.
+
+## Products
+- [Talora](https://play.google.com/store/apps/details?id=ai.talora.app): AI CV builder that tailors an ATS-ready résumé to a job link (Android).
+- [Recipia](https://recipia.site): recipe intelligence web app.
+- [Revive](https://play.google.com/store/apps/details?id=com.revive.revive): old-photo restoration and creative edits (Android).
+- [PropClips](https://propclips.live): turns real-estate listing photos into video reels (SaaS).
+- [Grovana](https://grovana.tech): AI marketing strategist that builds and runs a growth plan (SaaS).
+
+## Contact
+- hello@brightvane.org
+- https://brightvane.org/
