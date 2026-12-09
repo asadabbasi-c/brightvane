@@ -1,14 +1,23 @@
 # Brightvane
 
-> Brightvane is an independent product studio (Brightvane LLC, New Mexico, USA; studios in Karachi and Islamabad, Pakistan) that builds, owns and grows SaaS, consumer apps and applied-AI products. Founder: Asad Abbasi.
+> Brightvane is an independent product studio building SaaS, consumer apps and applied AI. It conceives, designs, ships and grows its own portfolio of software, and partners with a few founders a year. Brightvane LLC is registered in New Mexico, USA, with studios in Karachi and Islamabad, Pakistan. Founder: Asad Abbasi.
 
 ## Products
-- [Talora](https://play.google.com/store/apps/details?id=ai.talora.app): AI CV builder that tailors an ATS-ready résumé to a job link (Android).
-- [Recipia](https://recipia.site): recipe intelligence web app.
-- [Revive](https://play.google.com/store/apps/details?id=com.revive.revive): old-photo restoration and creative edits (Android).
-- [PropClips](https://propclips.live): turns real-estate listing photos into video reels (SaaS).
-- [Grovana](https://grovana.tech): AI marketing strategist that builds and runs a growth plan (SaaS).
+- [Talora](https://play.google.com/store/apps/details?id=ai.talora.app): AI CV builder that tailors an ATS-ready résumé to any job link (Android). Live.
+- [Recipia](https://recipia.site): recipe intelligence; cook with what is already in your kitchen (web). Live.
+- [Revive](https://play.google.com/store/apps/details?id=com.revive.revive): restores old photos, plus creative edits and short videos (Android). Live.
+- [PropClips](https://propclips.live): turns real-estate listing photos into video reels (SaaS). Live.
+- [Grovana](https://grovana.tech): AI marketing strategist that builds and runs a growth plan (SaaS). Live.
+- eCommerce cart recovery tool: finds abandoned checkouts and sends each shopper a personalised recovery message (SaaS). In build.
+- Ticketing platform: stadium-scale ticketing with iOS, Android and web apps, an organizer portal, box office and gate scanning. Platform build.
+
+## Working with Brightvane
+- [Partner with us](https://brightvane.org/partner/): founder partnerships from the first written PRD to the first paying users, in four steps (define, design, build, grow).
+- Capabilities: SaaS platforms, consumer apps, applied AI, growth systems.
+
+## Founder
+- Asad Abbasi: product leader with 17+ years building AI-powered consumer platforms, eCommerce marketplaces and SaaS products (Daraz/Alibaba Group, Carry1st, Laam, EasyFresh, Cityscape Technology, Upstart Commerce). [LinkedIn](https://www.linkedin.com/in/asad-abbasi)
 
 ## Contact
 - hello@brightvane.org
-- https://brightvane.org/
+- https://brightvane.org/#contact

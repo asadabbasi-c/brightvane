@@ -127,7 +127,7 @@
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
   function logoHTML(p, cls) {
-    return p.logo ? '<img src="' + p.logo + '" alt="" class="' + (cls || '') + '">' :
+    return p.logo ? '<img src="' + p.logo + '" alt="' + p.name + ' logo" class="' + (cls || '') + '">' :
       '<span class="sc-logo ' + (cls || '') + '" style="background:' + p.color + '">' + (p.icon || p.letter) + '</span>';
   }
   function slideImages(s) {
@@ -136,41 +136,7 @@
     return s.src ? [s.src] : [];
   }
 
-  /* ---------- Theme ---------- */
-  var themeMeta = $('meta[name="theme-color"]');
-  function applyTheme(t) {
-    document.documentElement.dataset.theme = t;
-    if (themeMeta) themeMeta.setAttribute('content', t === 'dark' ? '#0A0D18' : '#F8F8F4');
-    $('#themeToggle').setAttribute('aria-pressed', t === 'dark');
-  }
-  applyTheme(document.documentElement.dataset.theme || 'light');
-  $('#themeToggle').addEventListener('click', function () {
-    var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    applyTheme(t);
-    try { sessionStorage.setItem('bv-theme', t); } catch (e) {}
-  });
-  // Follow live OS/browser theme changes unless the visitor picked one this visit
-  var darkMQ = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-  if (darkMQ) {
-    var onScheme = function (e) {
-      var picked = null;
-      try { picked = sessionStorage.getItem('bv-theme'); } catch (err) {}
-      if (!picked) applyTheme(e.matches ? 'dark' : 'light');
-    };
-    if (darkMQ.addEventListener) darkMQ.addEventListener('change', onScheme);
-    else if (darkMQ.addListener) darkMQ.addListener(onScheme);
-  }
-
-  /* ---------- Nav ---------- */
-  var nav = $('#nav');
-  window.addEventListener('scroll', function () { nav.classList.toggle('is-scrolled', window.scrollY > 8); }, { passive: true });
-  var burger = $('#burger'), mobileMenu = $('#mobileMenu');
-  burger.addEventListener('click', function () {
-    var open = mobileMenu.classList.toggle('is-open');
-    burger.setAttribute('aria-expanded', open);
-  });
-  $$('a', mobileMenu).forEach(function (a) { a.addEventListener('click', function () { mobileMenu.classList.remove('is-open'); burger.setAttribute('aria-expanded', 'false'); }); });
-
+  /* ---------- Nav section highlighting ---------- */
   var navLinks = $$('.nav__links a');
   var secIO = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
@@ -276,36 +242,38 @@
     scTabs.appendChild(b);
   });
 
-  function frameHTML(s) {
+  function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); }
+  function altFor(s, p, fallback) { return esc(p.name + ': ' + (s.label || fallback)); }
+  function frameHTML(s, p) {
     switch (s.type) {
       case 'browser':
-        return '<div class="f-browser" data-zoom="' + s.src + '"><div class="f-browser__bar"><i></i><i></i><i></i><span>' + s.url + '</span></div><img src="' + s.src + '" alt="' + s.label + '" loading="lazy"' + (s.noPan ? ' class="no-pan"' : '') + '></div>';
+        return '<div class="f-browser" data-zoom="' + s.src + '"><div class="f-browser__bar"><i></i><i></i><i></i><span>' + s.url + '</span></div><img src="' + s.src + '" alt="' + altFor(s, p, 'web app screen') + '" loading="lazy"' + (s.noPan ? ' class="no-pan"' : '') + '></div>';
       case 'phone':
-        return '<div class="f-phone" data-zoom="' + s.src + '"><img src="' + s.src + '" alt="' + (s.label || 'App screen') + '" loading="lazy"' + (s.tall ? ' class="tall"' : '') + (s.contain ? ' style="object-fit:cover;object-position:center"' : '') + '></div>';
+        return '<div class="f-phone" data-zoom="' + s.src + '"><img src="' + s.src + '" alt="' + altFor(s, p, 'app screen') + '" loading="lazy"' + (s.tall ? ' class="tall"' : '') + (s.contain ? ' style="object-fit:cover;object-position:center"' : '') + '></div>';
       case 'video':
-        return '<div class="f-phone f-video"><video src="' + s.src + '" poster="' + s.poster + '" muted loop playsinline preload="none" aria-label="Product video"></video></div>';
+        return '<div class="f-phone f-video"><video src="' + s.src + '" poster="' + s.poster + '" muted loop playsinline preload="none" aria-label="' + esc(p.name + ' product video') + '"></video></div>';
       case 'store':
-        return '<div class="f-store" data-zoom="' + s.src + '"><img src="' + s.src + '" alt="' + (s.label || 'App store screenshot') + '" loading="lazy"></div>';
+        return '<div class="f-store" data-zoom="' + s.src + '"><img src="' + s.src + '" alt="' + altFor(s, p, 'app store screenshot') + '" loading="lazy"></div>';
       case 'post':
-        return '<div class="f-post" data-zoom="' + s.src + '"><img src="' + s.src + '" alt="' + (s.label || 'Campaign post') + '" loading="lazy"></div>';
+        return '<div class="f-post" data-zoom="' + s.src + '"><img src="' + s.src + '" alt="' + altFor(s, p, 'campaign post') + '" loading="lazy"></div>';
       case 'photo':
-        return '<div class="f-photo" data-zoom="' + s.src + '"><img src="' + s.src + '" alt="' + s.label + '" loading="lazy"></div>';
+        return '<div class="f-photo" data-zoom="' + s.src + '"><img src="' + s.src + '" alt="' + altFor(s, p, 'photo') + '" loading="lazy"></div>';
       case 'wide':
-        return '<div class="f-wide" data-zoom="' + s.src + '"><img src="' + s.src + '" alt="' + s.label + '" loading="lazy"></div>';
+        return '<div class="f-wide" data-zoom="' + s.src + '"><img src="' + s.src + '" alt="' + altFor(s, p, 'feature graphic') + '" loading="lazy"></div>';
       case 'duo':
-        return '<div class="f-duo">' + s.items.map(frameHTML).join('') + '</div>';
+        return '<div class="f-duo">' + s.items.map(function (it, k) { return frameHTML(it.label ? it : Object.assign({ label: s.label + ' (' + (k + 1) + ' of ' + s.items.length + ')' }, it), p); }).join('') + '</div>';
       case 'compare':
         return '<div class="f-compare" role="slider" aria-label="Before and after comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">' +
-          '<img src="' + s.before + '" alt="Original faded photo"><img class="after" src="' + s.after + '" alt="Restored photo">' +
+          '<img src="' + s.before + '" alt="' + esc(p.name + ': original faded photo') + '"><img class="after" src="' + s.after + '" alt="' + esc(p.name + ': the same photo restored') + '">' +
           '<span class="bar"></span><span class="knob">‹ ›</span><span class="tag tag--b">BEFORE</span><span class="tag tag--a">AFTER</span></div>';
     }
     return '';
   }
 
-  function thumbHTML(s) {
+  function thumbHTML(s, p) {
     var first = s.type === 'duo' ? s.items[0] : s;
     var src = s.thumb || (first.type === 'video' ? first.poster : first.src);
-    return src ? '<img src="' + src + '" alt="" loading="lazy">' : '<span class="sc-thumb__txt">' + s.label + '</span>';
+    return src ? '<img src="' + src + '" alt="' + altFor(s, p, 'screen') + '" loading="lazy">' : '<span class="sc-thumb__txt">' + s.label + '</span>';
   }
 
   function selectProduct(id, idx, user) {
@@ -332,10 +300,10 @@
       scFrame.innerHTML = '';
       scThumbs.innerHTML = '';
       p.slides.forEach(function (s, i) {
-        var d = el('div', 'slide', frameHTML(s));
+        var d = el('div', 'slide', frameHTML(s, p));
         d.dataset.i = i;
         scFrame.appendChild(d);
-        var t = el('button', 'sc-thumb', thumbHTML(s));
+        var t = el('button', 'sc-thumb', thumbHTML(s, p));
         t.setAttribute('aria-label', s.label);
         t.title = s.label;
         t.addEventListener('click', function () { showSlide(i, true); });
@@ -346,6 +314,7 @@
       cur.i = -1;
     }
     showSlide(idx || 0, user);
+    if (user && changed && window.bvTrack) window.bvTrack('showcase_view', { product_name: p.name });
   }
 
   function showSlide(i, user) {
@@ -440,6 +409,7 @@
     lb.hidden = false; paused = true;
     document.body.style.overflow = 'hidden';
     lbShow(Math.max(0, lbList.indexOf(z.dataset.zoom)));
+    if (window.bvTrack) window.bvTrack('showcase_view', { product_name: cur.p.name, view: 'lightbox' });
     $('#lbClose').focus();
   });
   function lbClose() { lb.hidden = true; document.body.style.overflow = ''; paused = false; if (lastFocus) lastFocus.focus(); }
@@ -466,7 +436,7 @@
   var wallA = [A + 'grovana/home.webp', A + 'talora/store-1.webp', A + 'ticketing/w01-home.webp', A + 'revive/app-4.webp', A + 'propclips/home.webp', A + 'cart/dashboard.webp', A + 'talora/store-3.webp', A + 'recipia/home.webp', A + 'ticketing/c20-ticket.webp', A + 'propclips/drone-villa.webp', A + 'grovana/pricing.webp'];
   var wallB = [A + 'ticketing/a02-onsale.webp', A + 'revive/app-2.webp', A + 'recipia/nutrition.webp', A + 'talora/store-6.webp', A + 'cart/analytics.webp', A + 'propclips/ai-twin.webp', A + 'ticketing/c12-view.webp', A + 'propclips/pricing.webp', A + 'talora/store-7.webp', A + 'recipia/cook-mode.webp', A + 'revive/story-5.webp'];
   function fillWall(host, list) {
-    list.concat(list).forEach(function (src) { var i = el('img'); i.src = src; i.alt = ''; i.loading = 'lazy'; i.decoding = 'async'; host.appendChild(i); });
+    list.concat(list).forEach(function (src) { var i = el('img'); i.src = src.replace(/\.webp$/, '-wall.webp'); i.alt = ''; i.loading = 'lazy'; i.decoding = 'async'; host.appendChild(i); });
   }
   fillWall($('#wallA'), wallA);
   fillWall($('#wallB'), wallB);
@@ -510,44 +480,4 @@
     card.addEventListener('mouseleave', function () { v.pause(); r.classList.remove('is-playing'); });
   });
 
-  /* ---------- Contact form (FormSubmit → hello@brightvane.org) ---------- */
-  var cf = $('#contactForm');
-  if (cf) {
-    var cfStatus = $('#cfStatus'), cfBtn = $('.cform__send', cf), cfLabel = cfBtn.innerHTML;
-    // "Ask for early access" style links pre-select the matching topic
-    document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href="#contact"]');
-      if (!a) return;
-      var want = /early access/i.test(a.textContent) ? 'Early access' : (a.closest('#scInfo') ? 'One of our products' : null);
-      if (want) { var r = $('input[name="topic"][value="' + want + '"]', cf); if (r) r.checked = true; }
-    });
-    cf.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (!cf.checkValidity()) { cf.classList.add('was-tried'); var bad = $(':invalid', cf); if (bad) bad.focus(); cfStatus.textContent = 'Please fill in your name, a valid email and a message.'; return; }
-      if (cf.elements._honey.value) return;
-      var data = {};
-      new FormData(cf).forEach(function (v, k) { data[k] = v; });
-      cfBtn.disabled = true; cfBtn.innerHTML = 'Sending…'; cfStatus.textContent = '';
-      fetch('https://formsubmit.co/ajax/hello@brightvane.org', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(data)
-      }).then(function (r) {
-        return r.json().catch(function () { return {}; }).then(function (j) {
-          if (!r.ok || j.success === false || j.success === 'false') throw new Error(j.message || 'Send failed');
-        });
-      }).then(function () {
-        cf.reset(); cf.classList.remove('was-tried'); cf.classList.add('is-sent');
-        cfBtn.innerHTML = 'Sent ✓';
-        cfStatus.textContent = "Thanks, we've got your message and will reply soon.";
-        setTimeout(function () { cf.classList.remove('is-sent'); cfBtn.innerHTML = cfLabel; cfBtn.disabled = false; }, 6000);
-      }).catch(function () {
-        cfBtn.disabled = false; cfBtn.innerHTML = cfLabel;
-        var body = encodeURIComponent((data.message || '') + '\n\n' + (data.name || ''));
-        cfStatus.innerHTML = 'That didn’t go through. Please email <a href="mailto:hello@brightvane.org?subject=' + encodeURIComponent(data.topic || 'Hello') + '&body=' + body + '">hello@brightvane.org</a> instead.';
-      });
-    });
-  }
-
-  $('#year').textContent = new Date().getFullYear();
 })();

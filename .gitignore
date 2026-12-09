@@ -14,3 +14,9 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# Internal SEO / growth reports — never commit
+brightvane-growth-plan-2026-12-07.md
+brightvane-seo-audit-2026-12-07.md
+brightvane-*-audit-*.md
+brightvane-*-plan-*.md
