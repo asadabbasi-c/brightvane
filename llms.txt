@@ -1,6 +1,6 @@
 # Brightvane
 
-> Brightvane is an independent product studio building SaaS, consumer apps and applied AI. It conceives, designs, ships and grows its own portfolio of software, and partners with a few founders a year. Brightvane LLC is registered in New Mexico, USA, with studios in Karachi and Islamabad, Pakistan. Founder: Asad Abbasi.
+> Brightvane is an independent product studio building SaaS, consumer apps and applied AI. It conceives, designs, ships and grows its own portfolio of software, and partners with a few founders a year. Brightvane LLC is based in New Mexico, USA, with studios in Karachi and Islamabad, Pakistan. Founder: Asad Abbasi.
 
 ## Products
 - [Talora](https://play.google.com/store/apps/details?id=ai.talora.app): AI CV builder that tailors an ATS-ready résumé to any job link (Android). Live.
@@ -17,6 +17,10 @@
 
 ## Founder
 - Asad Abbasi: product leader with 17+ years building AI-powered consumer platforms, eCommerce marketplaces and SaaS products (Daraz/Alibaba Group, Carry1st, Laam, EasyFresh, Cityscape Technology, Upstart Commerce). [LinkedIn](https://www.linkedin.com/in/asad-abbasi)
+
+## Policies
+- [Privacy policy](https://brightvane.org/privacy/)
+- [Terms of use](https://brightvane.org/terms/)
 
 ## Contact
 - hello@brightvane.org
