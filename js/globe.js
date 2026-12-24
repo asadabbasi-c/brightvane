@@ -65,8 +65,8 @@
       rim: 'rgba(129,147,255,0.45)', grid: 'rgba(129,147,255,0.12)',
       pill: '#121628', pillLine: '#2A3156', text: '#EEF0F8', core: '#0A0D18'
     } : {
-      dot: '#2B47F5', back: 0.09, glow: 'rgba(43,71,245,0.20)',
-      sphere: ['rgba(255,255,255,0.92)', 'rgba(236,239,255,0.82)', 'rgba(214,221,255,0.9)'],
+      dot: '#2B47F5', back: 0.09, glow: 'rgba(29,51,194,0.34)',
+      sphere: ['rgba(255,255,255,1)', 'rgba(232,236,255,0.97)', 'rgba(168,181,255,0.98)'],
       rim: 'rgba(43,71,245,0.35)', grid: 'rgba(43,71,245,0.10)',
       pill: '#FFFFFF', pillLine: '#E6E7E1', text: '#0E1222', core: '#FFFFFF'
     };
@@ -102,9 +102,9 @@
     g.setTransform(dpr * scale, 0, 0, dpr * scale, 0, 0);
     g.clearRect(0, 0, W, H);
 
-    var gr = g.createRadialGradient(CX, CY, R * 0.92, CX, CY, R * 1.3);
+    var gr = g.createRadialGradient(CX, CY + 22, R * 0.86, CX, CY + 22, R * 1.13);
     gr.addColorStop(0, T.glow); gr.addColorStop(1, 'rgba(43,71,245,0)');
-    g.fillStyle = gr; g.beginPath(); g.arc(CX, CY, R * 1.3, 0, 7); g.fill();
+    g.fillStyle = gr; g.beginPath(); g.arc(CX, CY + 22, R * 1.13, 0, 7); g.fill();
 
     var front = [];
     g.fillStyle = T.dot; g.globalAlpha = T.back;
@@ -113,8 +113,8 @@
       if (p[2] < 0) g.fillRect(p[0] - 0.8, p[1] - 0.8, 1.6, 1.6); else front.push(p);
     }
     g.globalAlpha = 1;
-    gr = g.createRadialGradient(CX - R * 0.38, CY - R * 0.42, R * 0.1, CX, CY, R);
-    gr.addColorStop(0, T.sphere[0]); gr.addColorStop(0.7, T.sphere[1]); gr.addColorStop(1, T.sphere[2]);
+    gr = g.createRadialGradient(CX - R * 0.12, CY - R * 0.5, R * 0.1, CX, CY - R * 0.06, R * 1.06);
+    gr.addColorStop(0, T.sphere[0]); gr.addColorStop(0.62, T.sphere[1]); gr.addColorStop(1, T.sphere[2]);
     g.fillStyle = gr; g.beginPath(); g.arc(CX, CY, R, 0, 7); g.fill();
     g.strokeStyle = T.rim; g.lineWidth = 1; g.stroke();
 

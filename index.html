@@ -21,8 +21,7 @@
   <meta name="twitter:title" content="Brightvane | Independent Product Studio" />
   <meta name="twitter:description" content="Brightvane is an independent product studio building SaaS, consumer apps and applied AI." />
   <meta name="twitter:image" content="https://brightvane.org/assets/og-image.jpg" />
-  <meta name="theme-color" content="#F8F8F4" />
-  <meta name="theme-color" content="#0A0D18" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#ECEEF4" />
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png" />
@@ -32,7 +31,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" /></noscript>
-  <link rel="stylesheet" href="css/styles.css?v=5" />
+  <link rel="stylesheet" href="css/styles.css?v=6" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-TPXSYBY294"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -97,14 +96,12 @@
   </script>
   <script>
     (function () {
-      // Light by default. Dark only when the browser/OS prefers dark,
-      // or when the visitor toggles it during this visit (not remembered across visits).
+      // Always opens light. Dark only when the visitor toggles it
+      // during this visit (not remembered across visits).
       try { localStorage.removeItem('bv-theme'); } catch (e) {}
       var t = null;
       try { t = sessionStorage.getItem('bv-theme'); } catch (e) {}
-      if (t !== 'dark' && t !== 'light') {
-        t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      }
+      if (t !== 'dark') t = 'light';
       document.documentElement.dataset.theme = t;
     })();
   </script>
@@ -197,9 +194,9 @@
     <!-- ============ STATS ============ -->
     <section class="container">
       <div class="stats reveal">
-        <div class="stat"><div class="stat__num"><span data-count="17">0</span>+</div><div class="stat__label">Years leading product</div></div>
-        <div class="stat"><div class="stat__num" data-count="7">0</div><div class="stat__label">Products in the portfolio</div></div>
-        <div class="stat"><div class="stat__num accent" data-count="5">0</div><div class="stat__label">Live in market</div></div>
+        <div class="stat"><div class="stat__num"><span data-count="17">17</span>+</div><div class="stat__label">Years leading product</div></div>
+        <div class="stat"><div class="stat__num" data-count="7">7</div><div class="stat__label">Products in the portfolio</div></div>
+        <div class="stat"><div class="stat__num accent" data-count="5">5</div><div class="stat__label">Live in market</div></div>
         <div class="stat"><div class="stat__num stat__num--text">Web, iOS<br/>+ Android</div><div class="stat__label">Where we ship</div></div>
       </div>
     </section>
@@ -467,7 +464,7 @@
       <div class="grid-3">
         <div class="scard reveal">
           <div class="founder"><span class="avatar">AA</span><div><strong>Asad Abbasi</strong><small>Founder</small></div></div>
-          <p>Seventeen-plus years leading product — from composable commerce platforms to AI SaaS. Brightvane is where that experience goes into products we own end to end.</p>
+          <p>Seventeen-plus years leading product — from marketplace apps to AI SaaS. Brightvane is where that experience goes into products we own end to end.</p>
           <a href="#founder" class="link" style="margin-top:14px">Career &amp; achievements <span class="arrow">→</span></a>
         </div>
         <div class="scard scard--tint reveal" style="--d:.08s">
@@ -611,8 +608,8 @@
     <button class="lightbox__nav lightbox__nav--next icon-btn" id="lbNext" aria-label="Next">→</button>
   </div>
 
-  <script defer src="js/site.js?v=4"></script>
+  <script defer src="js/site.js?v=5"></script>
   <script defer src="js/main.js?v=5"></script>
-  <script defer src="js/globe.js?v=1"></script>
+  <script defer src="js/globe.js?v=2"></script>
 </body>
 </html>

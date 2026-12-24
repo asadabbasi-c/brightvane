@@ -17,7 +17,7 @@
   var toggle = $('#themeToggle');
   function applyTheme(t) {
     document.documentElement.dataset.theme = t;
-    if (themeMeta) themeMeta.setAttribute('content', t === 'dark' ? '#0A0D18' : '#F8F8F4');
+    if (themeMeta) themeMeta.setAttribute('content', t === 'dark' ? '#0A0D18' : '#ECEEF4');
     if (toggle) toggle.setAttribute('aria-pressed', t === 'dark');
   }
   applyTheme(document.documentElement.dataset.theme || 'light');
@@ -26,17 +26,7 @@
     applyTheme(t);
     try { sessionStorage.setItem('bv-theme', t); } catch (e) {}
   });
-  // Follow live OS/browser theme changes unless the visitor picked one this visit
-  var darkMQ = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-  if (darkMQ) {
-    var onScheme = function (e) {
-      var picked = null;
-      try { picked = sessionStorage.getItem('bv-theme'); } catch (err) {}
-      if (!picked) applyTheme(e.matches ? 'dark' : 'light');
-    };
-    if (darkMQ.addEventListener) darkMQ.addEventListener('change', onScheme);
-    else if (darkMQ.addListener) darkMQ.addListener(onScheme);
-  }
+
 
   /* ---------- Nav ---------- */
   var nav = $('#nav');
