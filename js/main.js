@@ -55,18 +55,34 @@
       ]
     },
     {
-      id: 'propclips', name: 'PropClips', logo: A + 'propclips/logo.svg', color: '#F97316', bg: '#16110D',
+      id: 'yaniv', name: 'Yaniv', logo: A + 'yaniv/logo.webp', color: '#7C4DF0', bg: '#1B1433',
+      meta: ['Android', 'Mobile game'], status: 'live',
+      tagline: 'The lowest hand wins.',
+      desc: 'A fast card game with bots, private tables and online play. These screens show the new design, which arrives in the next update.',
+      points: ['Solo, private tables, ranked games and tournaments', 'Pick your cards while others are playing', 'Every move of the round, one tap away', '32 characters, card backs and table colours'],
+      link: { href: 'https://play.google.com/store/apps/details?id=com.yaniv.app', label: 'Get it on Google Play' },
+      slides: [
+        { type: 'duo', label: 'The table', items: [{ type: 'phone', src: A + 'yaniv/home.webp' }, { type: 'phone', src: A + 'yaniv/table.webp' }, { type: 'phone', src: A + 'yaniv/moves.webp' }] },
+        { type: 'duo', label: 'Yaniv, Assaf, champion', items: [{ type: 'phone', src: A + 'yaniv/yaniv.webp' }, { type: 'phone', src: A + 'yaniv/assaf.webp' }, { type: 'phone', src: A + 'yaniv/champion.webp' }] },
+        { type: 'duo', label: 'Characters and decks', items: [{ type: 'phone', src: A + 'yaniv/avatars.webp' }, { type: 'phone', src: A + 'yaniv/decks.webp' }, { type: 'phone', src: A + 'yaniv/lobby.webp' }] },
+        { type: 'photo', src: A + 'yaniv/key-art.webp', label: 'Key art' }
+      ]
+    },
+    {
+      id: 'propclips', name: 'PropClips', logo: A + 'propclips/logo.svg', color: '#8A6A34', bg: '#EDE3CF',
       meta: ['Web', 'SaaS'], status: 'live',
-      tagline: 'Turn listings into stories people actually love.',
-      desc: 'Add any property listing and get scroll-stopping captions, story cards and video reels for every platform in under 10 seconds.',
-      points: ['Listing photos to cinematic video reels', 'AI twin and avatar presenters for walkthroughs', 'Captions for Instagram, Facebook, X, WhatsApp, Snapchat & TikTok', 'Built for agents in the US, UK, Gulf and Africa'],
+      tagline: 'Every house has a reel in it.',
+      desc: 'Add a listing and a few phone photos, and get a video reel, story cards and captions to post. These screens show the 2.0 design, launching 15 January 2027.',
+      points: ['Listing photos to cinematic video reels', 'Captions written for each platform', 'Branded videos for every agent in a brokerage', 'Coming in 2.0: AI presenters, virtual staging and floor-plan walkthroughs'],
       link: { href: 'https://propclips.live', label: 'Visit propclips.live' },
       slides: [
-        { type: 'browser', src: A + 'propclips/home.webp', url: 'propclips.live', label: 'Live site', noPan: true },
-        { type: 'duo', label: 'Made with PropClips', items: [{ type: 'video', src: A + 'propclips/drone-villa.mp4', poster: A + 'propclips/drone-villa.webp' }, { type: 'video', src: A + 'propclips/ai-twin.mp4', poster: A + 'propclips/ai-twin.webp' }, { type: 'video', src: A + 'propclips/penthouse-walkthrough.mp4', poster: A + 'propclips/penthouse-walkthrough.webp' }] },
+        { type: 'browser', src: A + 'propclips/home.webp', url: 'propclips.live', label: 'New home page', noPan: true },
+        { type: 'duo', label: 'Made with PropClips', items: [{ type: 'video', src: A + 'propclips/drone-villa.mp4', poster: A + 'propclips/drone-villa.webp' }, { type: 'video', src: A + 'propclips/presenter.mp4', poster: A + 'propclips/presenter.webp' }, { type: 'video', src: A + 'propclips/penthouse-walkthrough.mp4', poster: A + 'propclips/penthouse-walkthrough.webp' }] },
+        { type: 'browser', src: A + 'propclips/campaign.webp', url: 'propclips.live', label: 'One listing, a full campaign', noPan: true },
+        { type: 'browser', src: A + 'propclips/brokerage.webp', url: 'propclips.live', label: 'For brokerages', noPan: true },
+        { type: 'browser', src: A + 'propclips/world.webp', url: 'propclips.live', label: 'Worldwide', noPan: true },
         { type: 'browser', src: A + 'propclips/pricing.webp', url: 'propclips.live/pricing', label: 'Pricing', noPan: true },
-        { type: 'duo', label: 'Mobile & social', items: [{ type: 'phone', src: A + 'propclips/home-mobile.webp', tall: true }, { type: 'post', src: A + 'propclips/post.webp' }] },
-        { type: 'duo', label: 'One listing, six platforms', items: [{ type: 'post', src: A + 'propclips/slide-1.webp' }, { type: 'post', src: A + 'propclips/slide-2.webp' }] }
+        { type: 'duo', label: 'On a phone', items: [{ type: 'phone', src: A + 'propclips/home-mobile.webp' }] }
       ]
     },
     {
@@ -116,6 +132,52 @@
         { type: 'browser', src: A + 'cart/analytics.webp', url: 'cart recovery · analytics', label: 'Recovery analytics', noPan: true },
         { type: 'browser', src: A + 'cart/campaigns.webp', url: 'cart recovery · campaigns', label: 'Recovery campaigns', noPan: true },
         { type: 'browser', src: A + 'cart/customers.webp', url: 'cart recovery · customers', label: 'Customer segments', noPan: true }
+      ]
+    },
+    {
+      id: 'discovery', name: 'Search and discovery', short: 'Search AI', color: '#0B6E6E', bg: '#D5E8E5',
+      icon: '<svg viewBox="0 0 24 24" width="55%" height="55%" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>',
+      meta: ['Web', 'Applied AI', 'eCommerce'], status: 'unnamed',
+      tagline: 'Shoppers say what they want. The store understands.',
+      desc: 'A search, recommendation and personalization engine for online stores. It matches products by meaning, then orders them for the person looking. Past work, shown for reference with illustrative screens and sample data.',
+      points: ['Search in plain language, not keywords', 'Recommendations based on what goes together', 'A home page arranged for each shopper', 'A clear reason behind every ranking'],
+      link: { href: '#contact', label: 'Talk to us about it', local: true },
+      slides: [
+        { type: 'browser', src: A + 'discovery/search.webp', url: 'search', label: 'Search by meaning', noPan: true },
+        { type: 'browser', src: A + 'discovery/personal.webp', url: 'personalization', label: 'One homepage, two shoppers', noPan: true },
+        { type: 'browser', src: A + 'discovery/graph.webp', url: 'recommendations', label: 'What goes together', noPan: true },
+        { type: 'duo', label: 'Shopping assistant', items: [{ type: 'phone', src: A + 'discovery/phone.webp' }] }
+      ]
+    },
+    {
+      id: 'commerce', name: 'D2C commerce', short: 'D2C commerce', color: '#D1451F', bg: '#F7DDD3',
+      icon: '<svg viewBox="0 0 24 24" width="55%" height="55%" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9 5.5 4h13L20 9M4 9v11h16V9M4 9h16M9 20v-6h6v6"/></svg>',
+      meta: ['Web', 'eCommerce', 'Platform'], status: 'unnamed',
+      tagline: 'A shop with its own personality, and the tools to run it.',
+      desc: 'A direct-to-consumer commerce platform: the storefront customers see, and the orders, stock, campaigns and finance behind it. Past work, shown for reference with illustrative screens and sample data.',
+      points: ['Branded storefront and product pages', 'Checkout with card or cash on delivery', 'Orders and returns across several warehouses', 'Visual page builder, no developer needed'],
+      link: { href: '#contact', label: 'Talk to us about it', local: true },
+      slides: [
+        { type: 'browser', src: A + 'commerce/store.webp', url: 'your store', label: 'Storefront', noPan: true },
+        { type: 'browser', src: A + 'commerce/product.webp', url: 'your store / dome lamp', label: 'Product page', noPan: true },
+        { type: 'duo', label: 'On a phone', items: [{ type: 'phone', src: A + 'commerce/mstore.webp' }, { type: 'phone', src: A + 'commerce/checkout.webp' }] },
+        { type: 'browser', src: A + 'commerce/orders.webp', url: 'admin / orders', label: 'Orders', noPan: true },
+        { type: 'browser', src: A + 'commerce/builder.webp', url: 'admin / pages', label: 'Page builder', noPan: true }
+      ]
+    },
+    {
+      id: 'people', name: 'HR and payroll', short: 'HR and payroll', color: '#8C2155', bg: '#F3DCE6',
+      icon: '<svg viewBox="0 0 24 24" width="55%" height="55%" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5c2.2.9 3.5 2.9 3.5 5.5"/></svg>',
+      meta: ['Web', 'SaaS', 'HR'], status: 'unnamed',
+      tagline: 'Payday without the spreadsheet.',
+      desc: 'Payroll, time off and team records in one place, so a sick day or a bonus reaches the payslip by itself. Past work, shown for reference with illustrative screens and sample data.',
+      points: ['Changes since last month, highlighted before you pay', 'One calendar for holidays, sick days and remote days', 'Team chart with roles and documents', 'Payslips that explain what changed'],
+      link: { href: '#contact', label: 'Talk to us about it', local: true },
+      slides: [
+        { type: 'browser', src: A + 'people/payroll.webp', url: 'payroll', label: 'Payroll run', noPan: true },
+        { type: 'browser', src: A + 'people/timeoff.webp', url: 'time off', label: 'Time off', noPan: true },
+        { type: 'browser', src: A + 'people/team.webp', url: 'team', label: 'Team', noPan: true },
+        { type: 'duo', label: 'On a phone', items: [{ type: 'phone', src: A + 'people/payslip.webp' }, { type: 'phone', src: A + 'people/leave.webp' }] }
       ]
     }
   ];
@@ -264,7 +326,7 @@
       scInfo.classList.remove('is-swap'); void scInfo.offsetWidth; scInfo.classList.add('is-swap');
       scInfo.innerHTML =
         '<div class="sc-head">' + logoHTML(p) + '<div><h3>' + p.name + '</h3><div class="sc-meta">' +
-        ({ live: '<span class="live">● Live</span>', build: '<span class="build">● In build</span>', platform: '<span class="plat">● Platform build</span>' })[p.status] +
+        ({ live: '<span class="live">● Live</span>', build: '<span class="build">● In build</span>', platform: '<span class="plat">● Platform build</span>', unnamed: '<span class="plat">● Past work</span>' })[p.status] +
         p.meta.map(function (m) { return '<span>' + m + '</span>'; }).join('') + '</div></div></div>' +
         '<p class="sc-tagline">' + p.tagline + '</p>' +
         '<p class="sc-desc">' + p.desc + '</p>' +
@@ -407,8 +469,8 @@
   window.addEventListener('hashchange', fromHash);
 
   /* ---------- Screenshot wall ---------- */
-  var wallA = [A + 'grovana/home.webp', A + 'talora/store-1.webp', A + 'ticketing/w01-home.webp', A + 'revive/app-4.webp', A + 'propclips/home.webp', A + 'cart/dashboard.webp', A + 'talora/store-3.webp', A + 'recipia/home.webp', A + 'ticketing/c20-ticket.webp', A + 'propclips/drone-villa.webp', A + 'grovana/pricing.webp'];
-  var wallB = [A + 'ticketing/a02-onsale.webp', A + 'revive/app-2.webp', A + 'recipia/nutrition.webp', A + 'talora/store-6.webp', A + 'cart/analytics.webp', A + 'propclips/ai-twin.webp', A + 'ticketing/c12-view.webp', A + 'propclips/pricing.webp', A + 'talora/store-7.webp', A + 'recipia/cook-mode.webp', A + 'revive/story-5.webp'];
+  var wallA = [A + 'grovana/home.webp', A + 'talora/store-1.webp', A + 'ticketing/w01-home.webp', A + 'revive/app-4.webp', A + 'propclips/home.webp', A + 'cart/dashboard.webp', A + 'talora/store-3.webp', A + 'recipia/home.webp', A + 'ticketing/c20-ticket.webp', A + 'propclips/drone-villa.webp', A + 'yaniv/table.webp', A + 'commerce/store.webp', A + 'people/payslip.webp', A + 'discovery/personal.webp', A + 'grovana/pricing.webp'];
+  var wallB = [A + 'ticketing/a02-onsale.webp', A + 'revive/app-2.webp', A + 'recipia/nutrition.webp', A + 'talora/store-6.webp', A + 'cart/analytics.webp', A + 'yaniv/champion.webp', A + 'discovery/search.webp', A + 'commerce/mstore.webp', A + 'people/payroll.webp', A + 'propclips/brokerage.webp', A + 'ticketing/c12-view.webp', A + 'propclips/pricing.webp', A + 'talora/store-7.webp', A + 'recipia/cook-mode.webp', A + 'revive/story-5.webp'];
   function fillWall(host, list) {
     list.concat(list).forEach(function (src) { var i = el('img'); i.src = src.replace(/\.webp$/, '-wall.webp'); i.alt = ''; i.loading = 'lazy'; i.decoding = 'async'; host.appendChild(i); });
   }

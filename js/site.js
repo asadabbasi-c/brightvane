@@ -49,7 +49,7 @@
   /* ---------- Click tracking (delegated) ---------- */
   var PRODUCT_HOSTS = {
     'propclips.live': 'PropClips', 'grovana.tech': 'Grovana', 'recipia.site': 'Recipia',
-    'ai.talora.app': 'Talora', 'com.revive.revive': 'Revive'
+    'ai.talora.app': 'Talora', 'com.revive.revive': 'Revive', 'com.yaniv.app': 'Yaniv'
   };
   function productFromHref(href) {
     for (var k in PRODUCT_HOSTS) if (href.indexOf(k) > -1) return PRODUCT_HOSTS[k];
