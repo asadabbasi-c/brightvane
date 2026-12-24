@@ -167,7 +167,8 @@
       })(performance.now());
     });
   }, { threshold: 0.6 });
-  $$('[data-count]').forEach(function (n) { cIO.observe(n); });
+  // The HTML holds the final value for no-JS readers; start from 0 only when animating.
+  $$('[data-count]').forEach(function (n) { if (!reduceMotion) n.textContent = '0'; cIO.observe(n); });
 
   /* ---------- Portfolio filter ---------- */
   var tabsWrap = $('.tabs'), pill = $('.tabs__pill', tabsWrap), tabs = $$('.tab', tabsWrap);
