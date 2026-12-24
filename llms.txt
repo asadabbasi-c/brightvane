@@ -11,11 +11,30 @@
 - eCommerce cart recovery tool: finds abandoned checkouts and sends each shopper a personalised recovery message (SaaS). In build.
 - Ticketing platform: stadium-scale ticketing with iOS, Android and web apps, an organizer portal, box office and gate scanning. Platform build.
 
+## Services
+- [SaaS platforms](https://brightvane.org/services/saas-development/): Multi-tenant web products with onboarding, subscriptions, roles and admin tooling.
+- [Consumer apps](https://brightvane.org/services/app-development/): iOS and Android apps with subscriptions, built around one job and planned for store discovery.
+- [Applied AI](https://brightvane.org/services/ai-product-development/): LLM and generative-media features that finish a job: writing, restoring, planning, editing video.
+- [Growth systems](https://brightvane.org/services/growth-systems/): Programmatic SEO, store optimisation and outbound engines that compound after launch.
+
+## Case studies
+- [PropClips](https://brightvane.org/work/propclips/): Turns property listings into video reels, story cards and captions.
+- [Grovana](https://brightvane.org/work/grovana/): An AI marketing strategist that rebuilds its plan every 30 days.
+- [Talora](https://brightvane.org/work/talora/): An AI CV builder that tailors a résumé to any job link.
+- [Recipia](https://brightvane.org/work/recipia/): Turns a photo, link or note into a recipe you can cook from, in 15 languages.
+- [Ticketing platform](https://brightvane.org/work/ticketing-platform/): Stadium-scale ticketing: fan apps, organizer portal, box office and gate scanning.
+
+## Guides for founders
+- [How to write a PRD that leads to a shippable product](https://brightvane.org/insights/how-to-write-a-prd/): The eight sections that matter, with a short worked example.
+- [Product studio vs agency: how to choose](https://brightvane.org/insights/product-studio-vs-agency/): An honest comparison of studio, agency, freelancer and in-house.
+- [From idea to first paying users: a 90-day plan](https://brightvane.org/insights/first-paying-users/): A week-by-week plan, with what to skip and when to stop.
+- [What to look for in an AI product partner](https://brightvane.org/insights/choosing-an-ai-product-partner/): Ten questions to ask, and what a good answer sounds like.
+
 ## Working with Brightvane
 - [Partner with us](https://brightvane.org/partner/): founder partnerships from the first written PRD to the first paying users, in four steps (define, design, build, grow).
-- Capabilities: SaaS platforms, consumer apps, applied AI, growth systems.
 
 ## Founder
+- [About Brightvane](https://brightvane.org/about/)
 - Asad Abbasi: product leader with 17+ years building AI-powered consumer platforms, eCommerce marketplaces and SaaS products (Daraz/Alibaba Group, Carry1st, Laam, EasyFresh, Cityscape Technology).
 
 ## Policies

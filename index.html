@@ -31,7 +31,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" /></noscript>
-  <link rel="stylesheet" href="css/styles.css?v=8" />
+  <link rel="stylesheet" href="css/styles.css?v=9" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-TPXSYBY294"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -56,6 +56,7 @@
         "image": "https://brightvane.org/assets/og-image.jpg",
         "description": "Brightvane is an independent product studio building SaaS, consumer apps and applied AI.",
         "slogan": "We build products people keep using.",
+        "brand": [{"@type": "Brand", "name": "Talora", "url": "https://play.google.com/store/apps/details?id=ai.talora.app"}, {"@type": "Brand", "name": "Recipia", "url": "https://recipia.site"}, {"@type": "Brand", "name": "Revive", "url": "https://play.google.com/store/apps/details?id=com.revive.revive"}, {"@type": "Brand", "name": "PropClips", "url": "https://propclips.live"}, {"@type": "Brand", "name": "Grovana", "url": "https://grovana.tech"}],
         "email": "hello@brightvane.org",
         "founder": { "@id": "https://brightvane.org/#asad" },
         "address": { "@type": "PostalAddress", "addressRegion": "NM", "addressCountry": "US" }
@@ -66,6 +67,7 @@
         "name": "Asad Abbasi",
         "jobTitle": "Founder",
         "description": "Product leader with 17+ years building AI-powered consumer platforms, eCommerce marketplaces and SaaS products.",
+        "url": "https://brightvane.org/about/",
         "worksFor": { "@id": "https://brightvane.org/#org" },
         "alumniOf": { "@type": "CollegeOrUniversity", "name": "Mehran University of Engineering and Technology" },
         "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "Certified Scrum Product Owner" },
@@ -118,11 +120,10 @@
         <span>Brightvane</span>
       </a>
       <nav class="nav__links" aria-label="Primary">
-        <a href="#work">Work</a>
-        <a href="#showcase">Products</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#approach">Approach</a>
-        <a href="#founder">Founder</a>
+        <a href="/services/">Services</a>
+        <a href="/work/">Work</a>
+        <a href="/insights/">Insights</a>
+        <a href="/about/">About</a>
         <a href="/partner/">Partner</a>
       </nav>
       <div class="nav__actions">
@@ -135,7 +136,7 @@
       </div>
     </div>
     <div class="nav__mobile" id="mobileMenu">
-      <a href="#work">Work</a><a href="#showcase">Products</a><a href="#capabilities">Capabilities</a><a href="#approach">Approach</a><a href="#founder">Founder</a><a href="/partner/">Partner</a><a href="#faq">FAQ</a>
+      <a href="/services/">Services</a><a href="/work/">Work</a><a href="/insights/">Insights</a><a href="/about/">About</a><a href="/partner/">Partner</a><a href="/#faq">FAQ</a>
       <a href="#contact" class="btn btn--primary">Start a project →</a>
     </div>
   </header>
@@ -203,7 +204,7 @@
       <div class="grid-products" id="productGrid">
         <article class="pcard reveal" data-cat="consumer" data-product="talora" tabindex="0">
           <div class="pcard__art art-talora">
-            <span class="badge"><i></i>Live</span><div class="sh-card sh-l"><img src="assets/products/talora/store-3.webp" alt="Talora app screen: job-match analysis" width="540" height="960" loading="lazy" decoding="async"></div><div class="sh-card sh-r"><img src="assets/products/talora/store-4.webp" alt="Talora app screen: tailored CV sections" width="540" height="960" loading="lazy" decoding="async"></div><div class="sh-card sh-c"><img src="assets/products/talora/store-1.webp" alt="Talora app screen: one CV, tailored to every job" width="540" height="960" loading="lazy" decoding="async"></div>
+            <span class="badge"><i></i>Live</span><div class="sh-card sh-l"><img src="assets/products/talora/store-3.webp" alt="Talora app screen: paste a job link and the app reads the listing" width="540" height="960" loading="lazy" decoding="async"></div><div class="sh-card sh-r"><img src="assets/products/talora/store-4.webp" alt="Talora app screen: match analysis showing the gaps in a CV" width="540" height="960" loading="lazy" decoding="async"></div><div class="sh-card sh-c"><img src="assets/products/talora/store-1.webp" alt="Talora app screen: one CV, tailored to every job" width="540" height="960" loading="lazy" decoding="async"></div>
           </div>
           <div class="pcard__body">
             <div class="pcard__top"><h3>Talora</h3><span class="mono">Android</span></div>
@@ -277,6 +278,14 @@
       </div>
     </section>
 
+    <!-- ============ CASE STUDIES ============ -->
+    <section class="container case-row" aria-labelledby="cases-h">
+      <h2 class="case-row__h" id="cases-h">How they were built</h2>
+      <div class="proof">
+        <a href="/work/propclips/"><b>PropClips</b><small>Turns property listings into video reels, story cards and captions.</small></a><a href="/work/grovana/"><b>Grovana</b><small>An AI marketing strategist that rebuilds its plan every 30 days.</small></a><a href="/work/talora/"><b>Talora</b><small>An AI CV builder that tailors a résumé to any job link.</small></a><a href="/work/recipia/"><b>Recipia</b><small>Turns a photo, link or note into a recipe you can cook from, in 15 languages.</small></a><a href="/work/ticketing-platform/"><b>Ticketing platform</b><small>Stadium-scale ticketing: fan apps, organizer portal, box office and gate scanning.</small></a><a href="/work/"><b>All case studies</b><small>The problem, the decisions and where each product stands.</small></a>
+      </div>
+    </section>
+
     <!-- ============ SHOWCASE ============ -->
     <section class="section showcase" id="showcase">
       <div class="container">
@@ -325,21 +334,25 @@
           <span class="cap__icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 9h18M8 21h8"/></svg></span>
           <h3>SaaS platforms</h3>
           <p>Multi-tenant web products with subscriptions, onboarding and the admin tooling to run them.</p>
+          <a class="link cap__link" href="/services/saas-development/">SaaS development <span class="arrow">→</span></a>
         </div>
         <div class="cap reveal" style="--d:.08s">
           <span class="cap__icon"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg></span>
           <h3>Consumer apps</h3>
           <p>Android and cross-platform apps, monetised with subscriptions and built for store discovery.</p>
+          <a class="link cap__link" href="/services/app-development/">App development <span class="arrow">→</span></a>
         </div>
         <div class="cap reveal" style="--d:.16s">
           <span class="cap__icon"><svg viewBox="0 0 24 24"><path d="M12 3c.7 4.6 2.4 6.3 7 7-4.6.7-6.3 2.4-7 7-.7-4.6-2.4-6.3-7-7 4.6-.7 6.3-2.4 7-7Z"/></svg></span>
           <h3>Applied AI</h3>
           <p>LLM and generative-media features that do real work: writing, restoring, planning, editing video.</p>
+          <a class="link cap__link" href="/services/ai-product-development/">AI product development <span class="arrow">→</span></a>
         </div>
         <div class="cap reveal" style="--d:.24s">
           <span class="cap__icon"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span>
           <h3>Growth systems</h3>
           <p>Programmatic SEO, store optimisation and outbound engines that compound after launch day.</p>
+          <a class="link cap__link" href="/services/growth-systems/">How growth works <span class="arrow">→</span></a>
         </div>
       </div>
     </section>
@@ -449,7 +462,7 @@
         <div class="scard reveal">
           <div class="founder"><span class="avatar">AA</span><div><strong>Asad Abbasi</strong><small>Founder</small></div></div>
           <p>Seventeen-plus years leading product — from marketplace apps to AI SaaS. Brightvane is where that experience goes into products we own end to end.</p>
-          <a href="#founder" class="link" style="margin-top:14px">Career &amp; achievements <span class="arrow">→</span></a>
+          <a href="/about/" class="link" style="margin-top:14px">About the studio <span class="arrow">→</span></a>
         </div>
         <div class="scard scard--tint reveal" style="--d:.08s">
           <p class="mono scard__eyebrow">Partner with us</p>
@@ -465,6 +478,15 @@
           </ul>
         </div>
       </div>
+    </section>
+
+    <!-- ============ INSIGHTS ============ -->
+    <section class="section container" id="insights">
+      <div class="section__head section__head--row">
+        <h2 class="h2 reveal">Guides for founders.</h2>
+        <a class="link" href="/insights/">All guides <span class="arrow">→</span></a>
+      </div>
+      <div class="link-cards"><a class="lcard" href="/insights/how-to-write-a-prd/"><span class="lcard__k">6 min read</span><h3>How to write a PRD that leads to a shippable product</h3><p>The eight sections that matter, with a short worked example.</p></a><a class="lcard" href="/insights/product-studio-vs-agency/"><span class="lcard__k">5 min read</span><h3>Product studio vs agency: how to choose</h3><p>An honest comparison of studio, agency, freelancer and in-house.</p></a><a class="lcard" href="/insights/first-paying-users/"><span class="lcard__k">6 min read</span><h3>From idea to first paying users: a 90-day plan</h3><p>A week-by-week plan, with what to skip and when to stop.</p></a></div>
     </section>
 
     <!-- ============ FAQ ============ -->
@@ -573,8 +595,8 @@
             <a href="https://propclips.live" target="_blank" rel="noopener">PropClips</a>
             <a href="https://grovana.tech" target="_blank" rel="noopener">Grovana</a>
           </div>
-          <div><p class="mono">Studio</p><a href="/partner/">Partner with us</a><a href="#capabilities">Capabilities</a><a href="#approach">Approach</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
-          <div><p class="mono">Elsewhere</p><a href="https://play.google.com/store" target="_blank" rel="noopener">Google Play</a></div>
+          <div><p class="mono">Services</p><a href="/services/saas-development/">SaaS platforms</a><a href="/services/app-development/">Consumer apps</a><a href="/services/ai-product-development/">Applied AI</a><a href="/services/growth-systems/">Growth systems</a></div>
+          <div><p class="mono">Studio</p><a href="/work/">Case studies</a><a href="/insights/">Insights</a><a href="/about/">About</a><a href="/partner/">Partner with us</a><a href="/#faq">FAQ</a><a href="/#contact">Contact</a></div>
         </div>
       </div>
       <div class="footer__bottom">
