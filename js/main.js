@@ -150,7 +150,10 @@
   var revIO = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); revIO.unobserve(e.target); } });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-  $$('.reveal').forEach(function (n) { revIO.observe(n); });
+  $$('.reveal').forEach(function (n) {
+    // The hero is the first thing people see, so it never waits for a scroll.
+    if (n.closest('.hero')) n.classList.add('is-in'); else revIO.observe(n);
+  });
 
   /* ---------- Count up ---------- */
   var cIO = new IntersectionObserver(function (entries) {
