@@ -11,9 +11,9 @@
 - [Grovana](https://grovana.tech): AI marketing strategist that builds and runs a growth plan (SaaS). Live.
 - eCommerce cart recovery tool: finds abandoned checkouts and sends each shopper a personalised recovery message (SaaS). In build.
 - Ticketing platform: stadium-scale ticketing with iOS, Android and web apps, an organizer portal, box office and gate scanning. Platform build.
-- Search and discovery (past work, shown without its name): AI search, recommendations and personalization for online stores.
-- D2C commerce platform (past work, shown without its name): storefront, checkout, orders, stock and a visual page builder.
-- HR and payroll tool (past work, shown without its name): payroll, time off and team records.
+- Search and discovery (platform build): AI search, recommendations and personalization for online stores.
+- D2C commerce (platform build): storefront, checkout, orders, stock and a visual page builder.
+- HR and payroll (platform build): payroll, time off and team records.
 
 ## Services
 - [SaaS platforms](https://brightvane.org/services/saas-development/): Multi-tenant web products with onboarding, subscriptions, roles and admin tooling.

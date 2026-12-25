@@ -137,29 +137,29 @@
     {
       id: 'discovery', name: 'Search and discovery', short: 'Search AI', color: '#0B6E6E', bg: '#D5E8E5',
       icon: '<svg viewBox="0 0 24 24" width="55%" height="55%" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>',
-      meta: ['Web', 'Applied AI', 'eCommerce'], status: 'unnamed',
+      meta: ['Web', 'Applied AI', 'eCommerce'], status: 'platform',
       tagline: 'Shoppers say what they want. The store understands.',
-      desc: 'A search, recommendation and personalization engine for online stores. It matches products by meaning, then orders them for the person looking. Past work, shown for reference with illustrative screens and sample data.',
+      desc: 'A search, recommendation and personalization engine for online stores. It matches products by meaning, then orders them for the person looking.',
       points: ['Search in plain language, not keywords', 'Recommendations based on what goes together', 'A home page arranged for each shopper', 'A clear reason behind every ranking'],
       link: { href: '#contact', label: 'Talk to us about it', local: true },
       slides: [
         { type: 'browser', src: A + 'discovery/search.webp', url: 'search', label: 'Search by meaning', noPan: true },
         { type: 'browser', src: A + 'discovery/personal.webp', url: 'personalization', label: 'One homepage, two shoppers', noPan: true },
-        { type: 'browser', src: A + 'discovery/graph.webp', url: 'recommendations', label: 'What goes together', noPan: true },
+        { type: 'browser', src: A + 'discovery/ranking.webp', url: 'ranking', label: 'Ranking controls', noPan: true },
         { type: 'duo', label: 'Shopping assistant', items: [{ type: 'phone', src: A + 'discovery/phone.webp' }] }
       ]
     },
     {
       id: 'commerce', name: 'D2C commerce', short: 'D2C commerce', color: '#D1451F', bg: '#F7DDD3',
       icon: '<svg viewBox="0 0 24 24" width="55%" height="55%" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9 5.5 4h13L20 9M4 9v11h16V9M4 9h16M9 20v-6h6v6"/></svg>',
-      meta: ['Web', 'eCommerce', 'Platform'], status: 'unnamed',
+      meta: ['Web', 'eCommerce', 'Platform'], status: 'platform',
       tagline: 'A shop with its own personality, and the tools to run it.',
-      desc: 'A direct-to-consumer commerce platform: the storefront customers see, and the orders, stock, campaigns and finance behind it. Past work, shown for reference with illustrative screens and sample data.',
+      desc: 'A direct-to-consumer commerce platform: the storefront customers see, and the orders, stock, campaigns and finance behind it.',
       points: ['Branded storefront and product pages', 'Checkout with card or cash on delivery', 'Orders and returns across several warehouses', 'Visual page builder, no developer needed'],
       link: { href: '#contact', label: 'Talk to us about it', local: true },
       slides: [
-        { type: 'browser', src: A + 'commerce/store.webp', url: 'your store', label: 'Storefront', noPan: true },
-        { type: 'browser', src: A + 'commerce/product.webp', url: 'your store / dome lamp', label: 'Product page', noPan: true },
+        { type: 'browser', src: A + 'commerce/store.webp', url: 'store', label: 'Storefront', noPan: true },
+        { type: 'browser', src: A + 'commerce/product.webp', url: 'store / product', label: 'Product page', noPan: true },
         { type: 'duo', label: 'On a phone', items: [{ type: 'phone', src: A + 'commerce/mstore.webp' }, { type: 'phone', src: A + 'commerce/checkout.webp' }] },
         { type: 'browser', src: A + 'commerce/orders.webp', url: 'admin / orders', label: 'Orders', noPan: true },
         { type: 'browser', src: A + 'commerce/builder.webp', url: 'admin / pages', label: 'Page builder', noPan: true }
@@ -168,10 +168,10 @@
     {
       id: 'people', name: 'HR and payroll', short: 'HR and payroll', color: '#8C2155', bg: '#F3DCE6',
       icon: '<svg viewBox="0 0 24 24" width="55%" height="55%" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5c2.2.9 3.5 2.9 3.5 5.5"/></svg>',
-      meta: ['Web', 'SaaS', 'HR'], status: 'unnamed',
+      meta: ['Web', 'SaaS', 'HR'], status: 'platform',
       tagline: 'Payday without the spreadsheet.',
-      desc: 'Payroll, time off and team records in one place, so a sick day or a bonus reaches the payslip by itself. Past work, shown for reference with illustrative screens and sample data.',
-      points: ['Changes since last month, highlighted before you pay', 'One calendar for holidays, sick days and remote days', 'Team chart with roles and documents', 'Payslips that explain what changed'],
+      desc: 'Payroll, time off and team records in one place, so a sick day or a bonus reaches the payslip by itself.',
+      points: ['Changes since last month, highlighted before you pay', 'One calendar for holidays, sick days and remote days', 'Team profiles with pay, time off and documents', 'Payslips that explain what changed'],
       link: { href: '#contact', label: 'Talk to us about it', local: true },
       slides: [
         { type: 'browser', src: A + 'people/payroll.webp', url: 'payroll', label: 'Payroll run', noPan: true },
@@ -326,7 +326,7 @@
       scInfo.classList.remove('is-swap'); void scInfo.offsetWidth; scInfo.classList.add('is-swap');
       scInfo.innerHTML =
         '<div class="sc-head">' + logoHTML(p) + '<div><h3>' + p.name + '</h3><div class="sc-meta">' +
-        ({ live: '<span class="live">● Live</span>', build: '<span class="build">● In build</span>', platform: '<span class="plat">● Platform build</span>', unnamed: '<span class="plat">● Past work</span>' })[p.status] +
+        ({ live: '<span class="live">● Live</span>', build: '<span class="build">● In build</span>', platform: '<span class="plat">● Platform build</span>' })[p.status] +
         p.meta.map(function (m) { return '<span>' + m + '</span>'; }).join('') + '</div></div></div>' +
         '<p class="sc-tagline">' + p.tagline + '</p>' +
         '<p class="sc-desc">' + p.desc + '</p>' +
