@@ -1,0 +1,12 @@
+﻿Item,Ask for,If you never get it,Who has it now,Requested on,Received on,Tested on
+Domain and DNS,"Registrar login in your company name, or a transfer to your account","Your website, email and app can all stop, and only whoever controls the registration can fix it",,,,
+Apple developer account,An app transfer to your own membership,You cannot ship updates to people who already have the app,,,,
+Google Play account,An app transfer to your own developer account,The same: a new listing starts with no reviews and no users,,,,
+Android signing keys,"The upload key, its alias and passwords, and confirmation of who holds the app signing key",A lost upload key can be reset. A lost app signing key that you managed yourself cannot,,,,
+Source code,"Repository ownership, with full history and every branch",You may have to rebuild from what users can see,,,,
+Database and files,"Owner access, plus a recent backup that you have restored once","Customer records are gone, and no developer can recreate them",,,,
+Hosting and cloud,Owner role and billing in your name,The service stops when the old card is declined,,,,
+Payments and subscriptions,Owner access to the payment provider and any subscription service,Money may go to an account you do not control,,,,
+Third-party keys,"A list of every outside service: email, SMS, maps, push, AI, analytics","Features fail one at a time, weeks later",,,,
+Build and release notes,The written steps from code to a live release,Each release becomes an investigation,,,,
+Rights to the work,A signed document that assigns the code and designs to you,You can hold the files and still not own them,,,,

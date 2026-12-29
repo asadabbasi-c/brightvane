@@ -34,6 +34,7 @@
 - [Product studio vs agency: how to choose](https://brightvane.org/insights/product-studio-vs-agency/): An honest comparison of studio, agency, freelancer and in-house.
 - [From idea to first paying users: a 90-day plan](https://brightvane.org/insights/first-paying-users/): A week-by-week plan, with what to skip and when to stop.
 - [What to look for in an AI product partner](https://brightvane.org/insights/choosing-an-ai-product-partner/): Ten questions to ask, and what a good answer sounds like.
+- [How to take over an app from another developer](https://brightvane.org/insights/taking-over-an-app/): What to collect, in what order, with an email you can copy.
 
 ## Working with Brightvane
 - [Partner with us](https://brightvane.org/partner/): founder partnerships from the first written PRD to the first paying users, in four steps (define, design, build, grow).

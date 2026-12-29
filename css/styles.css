@@ -958,9 +958,10 @@ figcaption { margin-top: 12px; font-size: 13.5px; color: var(--ink-2); }
 .nav__links a.is-active { color: var(--ink); }
 @media (min-width: 901px) {
   /* A fifth card fills the row instead of leaving a gap */
-  .link-cards--2 .lcard:last-child:nth-child(odd) { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr auto auto 1fr; column-gap: 30px; }
+  .link-cards--2 .lcard:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .link-cards--2 .lcard:last-child:nth-child(odd):has(img) { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr auto auto 1fr; column-gap: 30px; }
   .link-cards--2 .lcard:last-child:nth-child(odd) img { grid-row: 1 / -1; width: calc(100% + 12px); margin: -12px 0 -14px -12px; }
-  .link-cards--2 .lcard:last-child:nth-child(odd) .lcard__k { align-self: end; }
+  .link-cards--2 .lcard:last-child:nth-child(odd):has(img) .lcard__k { align-self: end; }
 }
 @media (max-width: 900px) {
   .link-cards { grid-template-columns: 1fr; }
